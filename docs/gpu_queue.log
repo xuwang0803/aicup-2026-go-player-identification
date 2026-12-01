@@ -1,0 +1,230 @@
+[11/10 00:22] 開始: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2/final.pth v2 all > runs/v2_evalcut_phase.txt 2>&1
+[11/10 00:35] 結束 exit=0: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2/final.pth v2 all > runs/v2_evalcut_phase.txt 2>&1
+[11/10 00:35] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2/final.pth runs/v2/final_b_tests1030.npz > runs/v2_b_tests1030.txt 2>&1
+[11/10 00:44] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2/final.pth runs/v2/final_b_tests1030.npz > runs/v2_b_tests1030.txt 2>&1
+[11/10 00:44] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2/final.pth runs/v2/final_b_heldout.npz data/split/val_v1.json > runs/v2_b_heldout.txt 2>&1
+[11/10 00:58] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2/final.pth runs/v2/final_b_heldout.npz data/split/val_v1.json > runs/v2_b_heldout.txt 2>&1
+[11/10 00:58] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_long --steps 36000 --eval_every 6000 > runs/v2_long.log 2>&1
+[11/10 03:35] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_long --steps 36000 --eval_every 6000 > runs/v2_long.log 2>&1
+[11/10 03:35] 開始: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_long/final.pth v2 all > runs/v2_long_evalcut.txt 2>&1
+[11/10 03:41] 結束 exit=0: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_long/final.pth v2 all > runs/v2_long_evalcut.txt 2>&1
+[11/10 03:41] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_long/final.pth runs/v2_long/final_b_heldout.npz data/split/val_v1.json > runs/v2_long_b_heldout.txt 2>&1
+[11/10 03:54] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_long/final.pth runs/v2_long/final_b_heldout.npz data/split/val_v1.json > runs/v2_long_b_heldout.txt 2>&1
+[11/10 03:54] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_long/final.pth runs/v2_long/final_b_tests1030.npz > runs/v2_long_b_tests1030.txt 2>&1
+[11/10 04:04] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_long/final.pth runs/v2_long/final_b_tests1030.npz > runs/v2_long_b_tests1030.txt 2>&1
+[11/10 04:04] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_x72 --steps 72000 --eval_every 12000 --seed 8 > runs/v2_x72.log 2>&1
+[11/10 04:21] 結束 exit=1: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_x72 --steps 72000 --eval_every 12000 --seed 8 > runs/v2_x72.log 2>&1
+[11/10 04:21] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_pc36k --steps 36000 --eval_every 6000 --seed 8 --pure_color > runs/v2_pc36k.log 2>&1
+[11/10 07:02] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_pc36k --steps 36000 --eval_every 6000 --seed 8 --pure_color > runs/v2_pc36k.log 2>&1
+[11/10 07:02] 開始: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_pc36k/final.pth v2 all > runs/v2_pc36k_evalcut.txt 2>&1
+[11/10 07:07] 結束 exit=0: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_pc36k/final.pth v2 all > runs/v2_pc36k_evalcut.txt 2>&1
+[11/10 07:07] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_pc36k/final.pth runs/v2_pc36k/final_b_heldout.npz data/split/val_v1.json > runs/v2_pc36k_b_heldout.txt 2>&1
+[11/10 07:21] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_pc36k/final.pth runs/v2_pc36k/final_b_heldout.npz data/split/val_v1.json > runs/v2_pc36k_b_heldout.txt 2>&1
+[11/10 07:21] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_pc36k/final.pth runs/v2_pc36k/final_b_tests1030.npz > runs/v2_pc36k_b_tests1030.txt 2>&1
+[11/10 07:30] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_pc36k/final.pth runs/v2_pc36k/final_b_tests1030.npz > runs/v2_pc36k_b_tests1030.txt 2>&1
+[11/10 07:30] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_b15_36k --blocks 15 --P 96 --M 16 --steps 36000 --eval_every 6000 > runs/v2_b15_36k.log 2>&1
+[11/10 10:36] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_b15_36k --blocks 15 --P 96 --M 16 --steps 36000 --eval_every 6000 > runs/v2_b15_36k.log 2>&1
+[11/10 10:36] 開始: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_b15_36k/final.pth v2 all > runs/v2_b15_36k_evalcut.txt 2>&1
+[11/10 10:44] 結束 exit=0: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_b15_36k/final.pth v2 all > runs/v2_b15_36k_evalcut.txt 2>&1
+[11/10 10:44] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_b15_36k/final.pth runs/v2_b15_36k/final_b_heldout.npz data/split/val_v1.json > runs/v2_b15_36k_b_heldout.txt 2>&1
+[11/10 11:04] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_b15_36k/final.pth runs/v2_b15_36k/final_b_heldout.npz data/split/val_v1.json > runs/v2_b15_36k_b_heldout.txt 2>&1
+[11/10 11:04] 開始: "$PY" -I -X utf8 src/make_sw.py runs/v2_b15_36k/final_b_heldout.npz runs/v2_b15_36k/sw_heldout.npz > runs/v2_b15_36k_sw.txt 2>&1
+[11/10 11:04] 結束 exit=0: "$PY" -I -X utf8 src/make_sw.py runs/v2_b15_36k/final_b_heldout.npz runs/v2_b15_36k/sw_heldout.npz > runs/v2_b15_36k_sw.txt 2>&1
+[11/10 11:04] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_b15_36k/final.pth runs/v2_b15_36k/final_b_tests1030.npz > runs/v2_b15_36k_b_tests1030.txt 2>&1
+[11/10 11:17] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_b15_36k/final.pth runs/v2_b15_36k/final_b_tests1030.npz > runs/v2_b15_36k_b_tests1030.txt 2>&1
+[11/10 11:17] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sg36k --steps 36000 --eval_every 6000 --seed 10 --same_game > runs/v2_sg36k.log 2>&1
+[11/10 14:00] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sg36k --steps 36000 --eval_every 6000 --seed 10 --same_game > runs/v2_sg36k.log 2>&1
+[11/10 14:00] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/exp_cut40_nosetup runs/v2_long/final.pth runs/exp_nosetup/L_cut40.npz > runs/exp_nosetup/L_cut40_embed.txt 2>&1
+[11/10 14:05] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/exp_cut40_nosetup runs/v2_long/final.pth runs/exp_nosetup/L_cut40.npz > runs/exp_nosetup/L_cut40_embed.txt 2>&1
+[11/10 14:05] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/exp_cut40_nosetup runs/v2_pc36k/final.pth runs/exp_nosetup/P_cut40.npz > runs/exp_nosetup/P_cut40_embed.txt 2>&1
+[11/10 14:10] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/exp_cut40_nosetup runs/v2_pc36k/final.pth runs/exp_nosetup/P_cut40.npz > runs/exp_nosetup/P_cut40_embed.txt 2>&1
+[11/10 14:10] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/exp_cut60_nosetup runs/v2_long/final.pth runs/exp_nosetup/L_cut60.npz > runs/exp_nosetup/L_cut60_embed.txt 2>&1
+[11/10 14:15] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/exp_cut60_nosetup runs/v2_long/final.pth runs/exp_nosetup/L_cut60.npz > runs/exp_nosetup/L_cut60_embed.txt 2>&1
+[11/10 14:15] 開始: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_sg36k/final.pth v2 all > runs/v2_sg36k_evalcut.txt 2>&1
+[11/10 14:21] 結束 exit=0: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_sg36k/final.pth v2 all > runs/v2_sg36k_evalcut.txt 2>&1
+[11/10 14:21] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sg36k/final.pth runs/v2_sg36k/final_b_heldout.npz data/split/val_v1.json > runs/v2_sg36k_b_heldout.txt 2>&1
+[11/10 14:35] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sg36k/final.pth runs/v2_sg36k/final_b_heldout.npz data/split/val_v1.json > runs/v2_sg36k_b_heldout.txt 2>&1
+[11/10 14:35] 開始: "$PY" -I -X utf8 src/make_sw.py runs/v2_sg36k/final_b_heldout.npz runs/v2_sg36k/sw_heldout.npz > runs/v2_sg36k_sw.txt 2>&1
+[11/10 14:35] 結束 exit=0: "$PY" -I -X utf8 src/make_sw.py runs/v2_sg36k/final_b_heldout.npz runs/v2_sg36k/sw_heldout.npz > runs/v2_sg36k_sw.txt 2>&1
+[11/10 14:35] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_sg36k/final.pth runs/v2_sg36k/final_b_tests1030.npz > runs/v2_sg36k_b_tests1030.txt 2>&1
+[11/10 14:44] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_sg36k/final.pth runs/v2_sg36k/final_b_tests1030.npz > runs/v2_sg36k_b_tests1030.txt 2>&1
+[11/10 14:44] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_s9 --steps 36000 --eval_every 6000 --seed 9 > runs/v2_s9.log 2>&1
+[11/10 18:35] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_s9 --steps 36000 --eval_every 6000 --seed 9 > runs/v2_s9.log 2>&1
+[11/10 18:35] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/exp_cut40_capture runs/v2_long/final.pth runs/exp_nosetup/L_cut40_capture.npz > runs/exp_nosetup/L_cut40_capture_embed.txt 2>&1
+[11/10 18:39] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/exp_cut40_capture runs/v2_long/final.pth runs/exp_nosetup/L_cut40_capture.npz > runs/exp_nosetup/L_cut40_capture_embed.txt 2>&1
+[11/10 18:39] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/exp_cut40_capture runs/v2_pc36k/final.pth runs/exp_nosetup/P_cut40_capture.npz > runs/exp_nosetup/P_cut40_capture_embed.txt 2>&1
+[11/10 18:43] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/exp_cut40_capture runs/v2_pc36k/final.pth runs/exp_nosetup/P_cut40_capture.npz > runs/exp_nosetup/P_cut40_capture_embed.txt 2>&1
+[11/10 18:43] 開始: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_s9/final.pth v2 all > runs/v2_s9_evalcut.txt 2>&1
+[11/10 18:49] 結束 exit=0: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_s9/final.pth v2 all > runs/v2_s9_evalcut.txt 2>&1
+[11/10 18:49] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_s9/final.pth runs/v2_s9/final_b_heldout.npz data/split/val_v1.json > runs/v2_s9_b_heldout.txt 2>&1
+[11/10 19:03] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_s9/final.pth runs/v2_s9/final_b_heldout.npz data/split/val_v1.json > runs/v2_s9_b_heldout.txt 2>&1
+[11/10 19:03] 開始: "$PY" -I -X utf8 src/make_sw.py runs/v2_s9/final_b_heldout.npz runs/v2_s9/sw_heldout.npz > runs/v2_s9_sw.txt 2>&1
+[11/10 19:03] 結束 exit=0: "$PY" -I -X utf8 src/make_sw.py runs/v2_s9/final_b_heldout.npz runs/v2_s9/sw_heldout.npz > runs/v2_s9_sw.txt 2>&1
+[11/10 19:03] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_s9/final.pth runs/v2_s9/final_b_tests1030.npz > runs/v2_s9_b_tests1030.txt 2>&1
+[11/10 19:13] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_s9/final.pth runs/v2_s9/final_b_tests1030.npz > runs/v2_s9_b_tests1030.txt 2>&1
+[11/10 19:13] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sg_s12 --steps 36000 --eval_every 6000 --seed 12 --same_game > runs/v2_sg_s12.log 2>&1
+[11/10 22:33] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sg_s12 --steps 36000 --eval_every 6000 --seed 12 --same_game > runs/v2_sg_s12.log 2>&1
+[11/10 22:33] 開始: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_sg_s12/final.pth v2 all > runs/v2_sg_s12_evalcut.txt 2>&1
+[11/10 22:42] 結束 exit=0: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_sg_s12/final.pth v2 all > runs/v2_sg_s12_evalcut.txt 2>&1
+[11/10 22:42] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sg_s12/final.pth runs/v2_sg_s12/final_b_heldout.npz data/split/val_v1.json > runs/v2_sg_s12_b_heldout.txt 2>&1
+[11/10 23:05] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sg_s12/final.pth runs/v2_sg_s12/final_b_heldout.npz data/split/val_v1.json > runs/v2_sg_s12_b_heldout.txt 2>&1
+[11/10 23:05] 開始: "$PY" -I -X utf8 src/make_sw.py runs/v2_sg_s12/final_b_heldout.npz runs/v2_sg_s12/sw_heldout.npz > runs/v2_sg_s12_sw.txt 2>&1
+[11/10 23:05] 結束 exit=0: "$PY" -I -X utf8 src/make_sw.py runs/v2_sg_s12/final_b_heldout.npz runs/v2_sg_s12/sw_heldout.npz > runs/v2_sg_s12_sw.txt 2>&1
+[11/10 23:05] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_sg_s12/final.pth runs/v2_sg_s12/final_b_tests1030.npz > runs/v2_sg_s12_b_tests1030.txt 2>&1
+[11/10 23:21] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_sg_s12/final.pth runs/v2_sg_s12/final_b_tests1030.npz > runs/v2_sg_s12_b_tests1030.txt 2>&1
+[11/10 23:21] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sg_s11 --steps 36000 --eval_every 6000 --seed 11 --same_game > runs/v2_sg_s11.log 2>&1
+[11/11 02:20] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sg_s11 --steps 36000 --eval_every 6000 --seed 11 --same_game > runs/v2_sg_s11.log 2>&1
+[11/11 02:20] 開始: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_sg_s11/final.pth v2 all > runs/v2_sg_s11_evalcut.txt 2>&1
+[11/11 02:25] 結束 exit=0: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_sg_s11/final.pth v2 all > runs/v2_sg_s11_evalcut.txt 2>&1
+[11/11 02:25] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sg_s11/final.pth runs/v2_sg_s11/final_b_heldout.npz data/split/val_v1.json > runs/v2_sg_s11_b_heldout.txt 2>&1
+[11/11 02:39] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sg_s11/final.pth runs/v2_sg_s11/final_b_heldout.npz data/split/val_v1.json > runs/v2_sg_s11_b_heldout.txt 2>&1
+[11/11 02:39] 開始: "$PY" -I -X utf8 src/make_sw.py runs/v2_sg_s11/final_b_heldout.npz runs/v2_sg_s11/sw_heldout.npz > runs/v2_sg_s11_sw.txt 2>&1
+[11/11 02:39] 結束 exit=0: "$PY" -I -X utf8 src/make_sw.py runs/v2_sg_s11/final_b_heldout.npz runs/v2_sg_s11/sw_heldout.npz > runs/v2_sg_s11_sw.txt 2>&1
+[11/11 02:39] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_sg_s11/final.pth runs/v2_sg_s11/final_b_tests1030.npz > runs/v2_sg_s11_b_tests1030.txt 2>&1
+[11/11 02:49] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_sg_s11/final.pth runs/v2_sg_s11/final_b_tests1030.npz > runs/v2_sg_s11_b_tests1030.txt 2>&1
+[11/11 02:49] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sg_s13 --steps 36000 --eval_every 6000 --seed 13 --same_game > runs/v2_sg_s13.log 2>&1
+[11/11 05:27] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sg_s13 --steps 36000 --eval_every 6000 --seed 13 --same_game > runs/v2_sg_s13.log 2>&1
+[11/11 05:27] 開始: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_sg_s13/final.pth v2 all > runs/v2_sg_s13_evalcut.txt 2>&1
+[11/11 05:33] 結束 exit=0: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_sg_s13/final.pth v2 all > runs/v2_sg_s13_evalcut.txt 2>&1
+[11/11 05:33] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sg_s13/final.pth runs/v2_sg_s13/final_b_heldout.npz data/split/val_v1.json > runs/v2_sg_s13_b_heldout.txt 2>&1
+[11/11 05:46] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sg_s13/final.pth runs/v2_sg_s13/final_b_heldout.npz data/split/val_v1.json > runs/v2_sg_s13_b_heldout.txt 2>&1
+[11/11 05:46] 開始: "$PY" -I -X utf8 src/make_sw.py runs/v2_sg_s13/final_b_heldout.npz runs/v2_sg_s13/sw_heldout.npz > runs/v2_sg_s13_sw.txt 2>&1
+[11/11 05:46] 結束 exit=0: "$PY" -I -X utf8 src/make_sw.py runs/v2_sg_s13/final_b_heldout.npz runs/v2_sg_s13/sw_heldout.npz > runs/v2_sg_s13_sw.txt 2>&1
+[11/11 05:46] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_sg_s13/final.pth runs/v2_sg_s13/final_b_tests1030.npz > runs/v2_sg_s13_b_tests1030.txt 2>&1
+[11/11 05:56] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_sg_s13/final.pth runs/v2_sg_s13/final_b_tests1030.npz > runs/v2_sg_s13_b_tests1030.txt 2>&1
+[11/11 05:56] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sg_s14 --steps 36000 --eval_every 6000 --seed 14 --same_game > runs/v2_sg_s14.log 2>&1
+[11/11 08:34] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sg_s14 --steps 36000 --eval_every 6000 --seed 14 --same_game > runs/v2_sg_s14.log 2>&1
+[11/11 08:34] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sg_s14/final.pth runs/v2_sg_s14/final_b_heldout.npz data/split/val_v1.json > runs/v2_sg_s14_b_heldout.txt 2>&1
+[11/11 08:48] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sg_s14/final.pth runs/v2_sg_s14/final_b_heldout.npz data/split/val_v1.json > runs/v2_sg_s14_b_heldout.txt 2>&1
+[11/11 08:48] 開始: "$PY" -I -X utf8 src/make_sw.py runs/v2_sg_s14/final_b_heldout.npz runs/v2_sg_s14/sw_heldout.npz > runs/v2_sg_s14_sw.txt 2>&1
+[11/11 08:48] 結束 exit=0: "$PY" -I -X utf8 src/make_sw.py runs/v2_sg_s14/final_b_heldout.npz runs/v2_sg_s14/sw_heldout.npz > runs/v2_sg_s14_sw.txt 2>&1
+[11/11 08:48] 開始: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_sg_s14/final.pth v2 all > runs/v2_sg_s14_evalcut.txt 2>&1
+[11/11 08:54] 結束 exit=0: "$PY" -I -X utf8 src/eval_cut.py $EVAL runs/v2_sg_s14/final.pth v2 all > runs/v2_sg_s14_evalcut.txt 2>&1
+[11/11 08:54] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_sg_s14/final.pth runs/v2_sg_s14/final_b_tests1030.npz > runs/v2_sg_s14_b_tests1030.txt 2>&1
+[11/11 09:04] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1030 runs/v2_sg_s14/final.pth runs/v2_sg_s14/final_b_tests1030.npz > runs/v2_sg_s14_b_tests1030.txt 2>&1
+[11/11 09:04] 開始: for i in $(seq 90); do [ -f runs/ens_select_sg14_d5.txt ] && ! ps -ef | grep -v grep | grep -q "ens_select.py.*sg_s14" && break; sleep 60; done  # 等最後一個評估跑完才清空佇列，keep_awake 才會撐到那時
+[11/11 09:05] 結束 exit=0: for i in $(seq 90); do [ -f runs/ens_select_sg14_d5.txt ] && ! ps -ef | grep -v grep | grep -q "ens_select.py.*sg_s14" && break; sleep 60; done  # 等最後一個評估跑完才清空佇列，keep_awake 才會撐到那時
+[11/11 09:05] 佇列清空
+[11/11 12:55] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgM32_s20 --steps 36000 --eval_every 6000 --seed 20 --same_game --M 32 --P 64 > runs/v2_sgM32_s20.log 2>&1
+[11/11 15:33] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgM32_s20 --steps 36000 --eval_every 6000 --seed 20 --same_game --M 32 --P 64 > runs/v2_sgM32_s20.log 2>&1
+[11/11 15:33] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgM32_s20/final.pth runs/v2_sgM32_s20/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgM32_s20_b_heldout.txt 2>&1
+[11/11 15:47] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgM32_s20/final.pth runs/v2_sgM32_s20/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgM32_s20_b_heldout.txt 2>&1
+[11/11 15:47] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgM32_s20/final.pth runs/v2_sgM32_s20/final_b_tests1111.npz > runs/v2_sgM32_s20_b_tests1111.txt 2>&1
+[11/11 15:48] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgM32_s20/final.pth runs/v2_sgM32_s20/final_b_tests1111.npz > runs/v2_sgM32_s20_b_tests1111.txt 2>&1
+[11/11 15:48] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgE17_s22 --steps 36000 --eval_every 6000 --seed 22 --same_game --max_windows 17 > runs/v2_sgE17_s22.log 2>&1
+[11/11 18:33] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgE17_s22 --steps 36000 --eval_every 6000 --seed 22 --same_game --max_windows 17 > runs/v2_sgE17_s22.log 2>&1
+[11/11 18:33] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgE17_s22/final.pth runs/v2_sgE17_s22/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgE17_s22_b_heldout.txt 2>&1
+[11/11 18:48] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgE17_s22/final.pth runs/v2_sgE17_s22/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgE17_s22_b_heldout.txt 2>&1
+[11/11 18:48] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgE17_s22/final.pth runs/v2_sgE17_s22/final_b_tests1111.npz > runs/v2_sgE17_s22_b_tests1111.txt 2>&1
+[11/11 18:50] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgE17_s22/final.pth runs/v2_sgE17_s22/final_b_tests1111.npz > runs/v2_sgE17_s22_b_tests1111.txt 2>&1
+[11/11 18:50] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sg36k/final.pth runs/v2_sg36k/final_b_trainref15.npz data/split/train_ref15_rows.npy > runs/v2_sg36k_b_trainref15.txt 2>&1
+[11/11 19:07] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sg36k/final.pth runs/v2_sg36k/final_b_trainref15.npz data/split/train_ref15_rows.npy > runs/v2_sg36k_b_trainref15.txt 2>&1
+[11/11 19:07] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sg_s15 --steps 36000 --eval_every 6000 --seed 15 --same_game > runs/v2_sg_s15.log 2>&1
+[11/11 22:17] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sg_s15 --steps 36000 --eval_every 6000 --seed 15 --same_game > runs/v2_sg_s15.log 2>&1
+[11/11 22:17] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sg_s15/final.pth runs/v2_sg_s15/final_b_heldout.npz data/split/val_v1.json > runs/v2_sg_s15_b_heldout.txt 2>&1
+[11/11 22:32] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sg_s15/final.pth runs/v2_sg_s15/final_b_heldout.npz data/split/val_v1.json > runs/v2_sg_s15_b_heldout.txt 2>&1
+[11/11 22:32] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sg_s15/final.pth runs/v2_sg_s15/final_b_tests1111.npz > runs/v2_sg_s15_b_tests1111.txt 2>&1
+[11/11 22:34] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sg_s15/final.pth runs/v2_sg_s15/final_b_tests1111.npz > runs/v2_sg_s15_b_tests1111.txt 2>&1
+[11/11 22:34] 開始: "$PY" -I -X utf8 experiments/embed_opp.py data/cache/tests_1111 runs/v2_sg36k/final.pth runs/v2_sg36k/final_b_tests1111_opp.npz > runs/v2_sg36k_b_tests1111_opp.txt 2>&1
+[11/11 22:36] 結束 exit=0: "$PY" -I -X utf8 experiments/embed_opp.py data/cache/tests_1111 runs/v2_sg36k/final.pth runs/v2_sg36k/final_b_tests1111_opp.npz > runs/v2_sg36k_b_tests1111_opp.txt 2>&1
+[11/11 22:36] 開始: "$PY" -I -X utf8 experiments/embed_opp.py data/cache/tests_1111 runs/v2_sg_s12/final.pth runs/v2_sg_s12/final_b_tests1111_opp.npz > runs/v2_sg_s12_b_tests1111_opp.txt 2>&1
+[11/11 22:38] 結束 exit=0: "$PY" -I -X utf8 experiments/embed_opp.py data/cache/tests_1111 runs/v2_sg_s12/final.pth runs/v2_sg_s12/final_b_tests1111_opp.npz > runs/v2_sg_s12_b_tests1111_opp.txt 2>&1
+[11/11 22:38] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgMid_s24 --steps 36000 --eval_every 6000 --seed 24 --same_game --skip_windows 17 --max_windows 30 > runs/v2_sgMid_s24.log 2>&1
+[11/11 23:16] 結束 exit=1: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgMid_s24 --steps 36000 --eval_every 6000 --seed 24 --same_game --skip_windows 17 --max_windows 30 > runs/v2_sgMid_s24.log 2>&1
+[11/11 23:16] 開始: until [ -f runs/queue_resume.flag ]; do sleep 30; done; rm -f runs/queue_resume.flag
+[11/12 00:32] 結束 exit=0: until [ -f runs/queue_resume.flag ]; do sleep 30; done; rm -f runs/queue_resume.flag
+[11/12 00:32] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgMid_s24 --steps 36000 --eval_every 6000 --seed 24 --same_game --skip_windows 17 --max_windows 30 > runs/v2_sgMid_s24.log 2>&1
+[11/12 04:06] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgMid_s24 --steps 36000 --eval_every 6000 --seed 24 --same_game --skip_windows 17 --max_windows 30 > runs/v2_sgMid_s24.log 2>&1
+[11/12 04:06] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgMid_s24/final.pth runs/v2_sgMid_s24/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgMid_s24_b_heldout.txt 2>&1
+[11/12 04:22] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgMid_s24/final.pth runs/v2_sgMid_s24/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgMid_s24_b_heldout.txt 2>&1
+[11/12 04:22] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgMid_s24/final.pth runs/v2_sgMid_s24/final_b_tests1111.npz > runs/v2_sgMid_s24_b_tests1111.txt 2>&1
+[11/12 04:24] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgMid_s24/final.pth runs/v2_sgMid_s24/final_b_tests1111.npz > runs/v2_sgMid_s24_b_tests1111.txt 2>&1
+[11/12 04:24] 開始: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgMid_s24 runs/win/v2_sgMid_s24.npz > runs/v2_sgMid_s24_win.txt 2>&1
+[11/12 04:26] 結束 exit=0: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgMid_s24 runs/win/v2_sgMid_s24.npz > runs/v2_sgMid_s24_win.txt 2>&1
+[11/12 04:26] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgE17_s26 --steps 36000 --eval_every 6000 --seed 26 --same_game --max_windows 17 > runs/v2_sgE17_s26.log 2>&1
+[11/12 10:28] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgE17_s26 --steps 36000 --eval_every 6000 --seed 26 --same_game --max_windows 17 > runs/v2_sgE17_s26.log 2>&1
+[11/12 10:28] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgE17_s26/final.pth runs/v2_sgE17_s26/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgE17_s26_b_heldout.txt 2>&1
+[11/12 10:42] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgE17_s26/final.pth runs/v2_sgE17_s26/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgE17_s26_b_heldout.txt 2>&1
+[11/12 10:42] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgE17_s26/final.pth runs/v2_sgE17_s26/final_b_tests1111.npz > runs/v2_sgE17_s26_b_tests1111.txt 2>&1
+[11/12 10:43] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgE17_s26/final.pth runs/v2_sgE17_s26/final_b_tests1111.npz > runs/v2_sgE17_s26_b_tests1111.txt 2>&1
+[11/12 10:43] 開始: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgE17_s26 runs/win/v2_sgE17_s26.npz > runs/v2_sgE17_s26_win.txt 2>&1
+[11/12 10:45] 結束 exit=0: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgE17_s26 runs/win/v2_sgE17_s26.npz > runs/v2_sgE17_s26_win.txt 2>&1
+[11/12 10:45] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgM8_s25 --steps 36000 --eval_every 6000 --seed 25 --same_game --M 8 --P 256 > runs/v2_sgM8_s25.log 2>&1
+[11/12 13:27] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgM8_s25 --steps 36000 --eval_every 6000 --seed 25 --same_game --M 8 --P 256 > runs/v2_sgM8_s25.log 2>&1
+[11/12 13:27] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgM8_s25/final.pth runs/v2_sgM8_s25/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgM8_s25_b_heldout.txt 2>&1
+[11/12 13:41] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgM8_s25/final.pth runs/v2_sgM8_s25/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgM8_s25_b_heldout.txt 2>&1
+[11/12 13:41] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgM8_s25/final.pth runs/v2_sgM8_s25/final_b_tests1111.npz > runs/v2_sgM8_s25_b_tests1111.txt 2>&1
+[11/12 13:42] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgM8_s25/final.pth runs/v2_sgM8_s25/final_b_tests1111.npz > runs/v2_sgM8_s25_b_tests1111.txt 2>&1
+[11/12 13:42] 開始: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgM8_s25 runs/win/v2_sgM8_s25.npz > runs/v2_sgM8_s25_win.txt 2>&1
+[11/12 13:44] 結束 exit=0: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgM8_s25 runs/win/v2_sgM8_s25.npz > runs/v2_sgM8_s25_win.txt 2>&1
+[11/12 13:44] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgE17_s27 --steps 36000 --eval_every 6000 --seed 27 --same_game --max_windows 17 > runs/v2_sgE17_s27.log 2>&1
+[11/12 16:25] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgE17_s27 --steps 36000 --eval_every 6000 --seed 27 --same_game --max_windows 17 > runs/v2_sgE17_s27.log 2>&1
+[11/12 16:25] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgE17_s27/final.pth runs/v2_sgE17_s27/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgE17_s27_b_heldout.txt 2>&1
+[11/12 16:38] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgE17_s27/final.pth runs/v2_sgE17_s27/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgE17_s27_b_heldout.txt 2>&1
+[11/12 16:38] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgE17_s27/final.pth runs/v2_sgE17_s27/final_b_tests1111.npz > runs/v2_sgE17_s27_b_tests1111.txt 2>&1
+[11/12 16:40] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgE17_s27/final.pth runs/v2_sgE17_s27/final_b_tests1111.npz > runs/v2_sgE17_s27_b_tests1111.txt 2>&1
+[11/12 16:40] 開始: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgE17_s27 runs/win/v2_sgE17_s27.npz > runs/v2_sgE17_s27_win.txt 2>&1
+[11/12 16:41] 結束 exit=0: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgE17_s27 runs/win/v2_sgE17_s27.npz > runs/v2_sgE17_s27_win.txt 2>&1
+[11/12 16:41] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sg_s16 --steps 36000 --eval_every 6000 --seed 16 --same_game > runs/v2_sg_s16.log 2>&1
+[11/12 19:32] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sg_s16 --steps 36000 --eval_every 6000 --seed 16 --same_game > runs/v2_sg_s16.log 2>&1
+[11/12 19:32] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sg_s16/final.pth runs/v2_sg_s16/final_b_heldout.npz data/split/val_v1.json > runs/v2_sg_s16_b_heldout.txt 2>&1
+[11/12 19:45] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sg_s16/final.pth runs/v2_sg_s16/final_b_heldout.npz data/split/val_v1.json > runs/v2_sg_s16_b_heldout.txt 2>&1
+[11/12 19:45] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sg_s16/final.pth runs/v2_sg_s16/final_b_tests1111.npz > runs/v2_sg_s16_b_tests1111.txt 2>&1
+[11/12 19:47] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sg_s16/final.pth runs/v2_sg_s16/final_b_tests1111.npz > runs/v2_sg_s16_b_tests1111.txt 2>&1
+[11/12 19:47] 開始: "$PY" -I -X utf8 experiments/embed_windows.py v2_sg_s16 runs/win/v2_sg_s16.npz > runs/v2_sg_s16_win.txt 2>&1
+[11/12 19:49] 結束 exit=0: "$PY" -I -X utf8 experiments/embed_windows.py v2_sg_s16 runs/win/v2_sg_s16.npz > runs/v2_sg_s16_win.txt 2>&1
+[11/12 19:49] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgM8xc_s32 --steps 36000 --eval_every 6000 --seed 32 --same_game --M 8 --P 256 --xcolor 1 > runs/v2_sgM8xc_s32.log 2>&1
+[11/12 22:29] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgM8xc_s32 --steps 36000 --eval_every 6000 --seed 32 --same_game --M 8 --P 256 --xcolor 1 > runs/v2_sgM8xc_s32.log 2>&1
+[11/12 22:29] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgM8xc_s32/final.pth runs/v2_sgM8xc_s32/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgM8xc_s32_b_heldout.txt 2>&1
+[11/12 22:43] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgM8xc_s32/final.pth runs/v2_sgM8xc_s32/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgM8xc_s32_b_heldout.txt 2>&1
+[11/12 22:43] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgM8xc_s32/final.pth runs/v2_sgM8xc_s32/final_b_tests1111.npz > runs/v2_sgM8xc_s32_b_tests1111.txt 2>&1
+[11/12 22:45] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgM8xc_s32/final.pth runs/v2_sgM8xc_s32/final_b_tests1111.npz > runs/v2_sgM8xc_s32_b_tests1111.txt 2>&1
+[11/12 22:45] 開始: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgM8xc_s32 runs/win/v2_sgM8xc_s32.npz > runs/v2_sgM8xc_s32_win.txt 2>&1
+[11/12 22:46] 結束 exit=0: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgM8xc_s32 runs/win/v2_sgM8xc_s32.npz > runs/v2_sgM8xc_s32_win.txt 2>&1
+[11/12 22:46] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgE17M8_s28 --steps 36000 --eval_every 6000 --seed 28 --same_game --max_windows 17 --M 8 --P 256 > runs/v2_sgE17M8_s28.log 2>&1
+[11/13 01:29] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgE17M8_s28 --steps 36000 --eval_every 6000 --seed 28 --same_game --max_windows 17 --M 8 --P 256 > runs/v2_sgE17M8_s28.log 2>&1
+[11/13 01:29] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgE17M8_s28/final.pth runs/v2_sgE17M8_s28/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgE17M8_s28_b_heldout.txt 2>&1
+[11/13 01:43] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgE17M8_s28/final.pth runs/v2_sgE17M8_s28/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgE17M8_s28_b_heldout.txt 2>&1
+[11/13 01:43] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgE17M8_s28/final.pth runs/v2_sgE17M8_s28/final_b_tests1111.npz > runs/v2_sgE17M8_s28_b_tests1111.txt 2>&1
+[11/13 01:44] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgE17M8_s28/final.pth runs/v2_sgE17M8_s28/final_b_tests1111.npz > runs/v2_sgE17M8_s28_b_tests1111.txt 2>&1
+[11/13 01:44] 開始: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgE17M8_s28 runs/win/v2_sgE17M8_s28.npz > runs/v2_sgE17M8_s28_win.txt 2>&1
+[11/13 01:46] 結束 exit=0: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgE17M8_s28 runs/win/v2_sgE17M8_s28.npz > runs/v2_sgE17M8_s28_win.txt 2>&1
+[11/13 01:46] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_lv_s33 --steps 12000 --eval_every 6000 --seed 33 --same_game --level > runs/v2_lv_s33.log 2>&1
+[11/13 02:38] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_lv_s33 --steps 12000 --eval_every 6000 --seed 33 --same_game --level > runs/v2_lv_s33.log 2>&1
+[11/13 02:38] 開始: "$PY" -I -X utf8 experiments/level_logits.py v2_lv_s33 > runs/v2_lv_s33_logits.txt 2>&1
+[11/13 02:41] 結束 exit=0: "$PY" -I -X utf8 experiments/level_logits.py v2_lv_s33 > runs/v2_lv_s33_logits.txt 2>&1
+[11/13 02:41] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgM4_s29 --steps 36000 --eval_every 6000 --seed 29 --same_game --M 4 --P 512 > runs/v2_sgM4_s29.log 2>&1
+[11/13 05:21] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgM4_s29 --steps 36000 --eval_every 6000 --seed 29 --same_game --M 4 --P 512 > runs/v2_sgM4_s29.log 2>&1
+[11/13 05:21] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgM4_s29/final.pth runs/v2_sgM4_s29/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgM4_s29_b_heldout.txt 2>&1
+[11/13 05:35] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgM4_s29/final.pth runs/v2_sgM4_s29/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgM4_s29_b_heldout.txt 2>&1
+[11/13 05:35] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgM4_s29/final.pth runs/v2_sgM4_s29/final_b_tests1111.npz > runs/v2_sgM4_s29_b_tests1111.txt 2>&1
+[11/13 05:37] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgM4_s29/final.pth runs/v2_sgM4_s29/final_b_tests1111.npz > runs/v2_sgM4_s29_b_tests1111.txt 2>&1
+[11/13 05:37] 開始: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgM4_s29 runs/win/v2_sgM4_s29.npz > runs/v2_sgM4_s29_win.txt 2>&1
+[11/13 05:38] 結束 exit=0: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgM4_s29 runs/win/v2_sgM4_s29.npz > runs/v2_sgM4_s29_win.txt 2>&1
+[11/13 05:38] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgM8b15_s31 --steps 48000 --eval_every 6000 --seed 31 --same_game --M 8 --P 256 --blocks 15 > runs/v2_sgM8b15_s31.log 2>&1
+[11/13 11:00] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgM8b15_s31 --steps 48000 --eval_every 6000 --seed 31 --same_game --M 8 --P 256 --blocks 15 > runs/v2_sgM8b15_s31.log 2>&1
+[11/13 11:00] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgM8b15_s31/final.pth runs/v2_sgM8b15_s31/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgM8b15_s31_b_heldout.txt 2>&1
+[11/13 11:21] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgM8b15_s31/final.pth runs/v2_sgM8b15_s31/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgM8b15_s31_b_heldout.txt 2>&1
+[11/13 11:21] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgM8b15_s31/final.pth runs/v2_sgM8b15_s31/final_b_tests1111.npz > runs/v2_sgM8b15_s31_b_tests1111.txt 2>&1
+[11/13 11:24] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgM8b15_s31/final.pth runs/v2_sgM8b15_s31/final_b_tests1111.npz > runs/v2_sgM8b15_s31_b_tests1111.txt 2>&1
+[11/13 11:24] 開始: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgM8b15_s31 runs/win/v2_sgM8b15_s31.npz > runs/v2_sgM8b15_s31_win.txt 2>&1
+[11/13 11:26] 結束 exit=0: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgM8b15_s31 runs/win/v2_sgM8b15_s31.npz > runs/v2_sgM8b15_s31_win.txt 2>&1
+[11/13 11:26] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgE17M8_s34 --steps 36000 --eval_every 6000 --seed 34 --same_game --max_windows 17 --M 8 --P 256 > runs/v2_sgE17M8_s34.log 2>&1
+[11/13 14:56] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgE17M8_s34 --steps 36000 --eval_every 6000 --seed 34 --same_game --max_windows 17 --M 8 --P 256 > runs/v2_sgE17M8_s34.log 2>&1
+[11/13 14:56] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgE17M8_s34/final.pth runs/v2_sgE17M8_s34/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgE17M8_s34_b_heldout.txt 2>&1
+[11/13 15:12] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgE17M8_s34/final.pth runs/v2_sgE17M8_s34/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgE17M8_s34_b_heldout.txt 2>&1
+[11/13 15:12] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgE17M8_s34/final.pth runs/v2_sgE17M8_s34/final_b_tests1111.npz > runs/v2_sgE17M8_s34_b_tests1111.txt 2>&1
+[11/13 15:14] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgE17M8_s34/final.pth runs/v2_sgE17M8_s34/final_b_tests1111.npz > runs/v2_sgE17M8_s34_b_tests1111.txt 2>&1
+[11/13 15:14] 開始: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgE17M8_s34 runs/win/v2_sgE17M8_s34.npz > runs/v2_sgE17M8_s34_win.txt 2>&1
+[11/13 15:15] 結束 exit=0: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgE17M8_s34 runs/win/v2_sgE17M8_s34.npz > runs/v2_sgE17M8_s34_win.txt 2>&1
+[11/13 15:15] 開始: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgM8_s30 --steps 36000 --eval_every 6000 --seed 30 --same_game --M 8 --P 256 > runs/v2_sgM8_s30.log 2>&1
+[11/13 18:49] 結束 exit=0: "$PY" -I -X utf8 src/train_v2.py $DATA --out runs/v2_sgM8_s30 --steps 36000 --eval_every 6000 --seed 30 --same_game --M 8 --P 256 > runs/v2_sgM8_s30.log 2>&1
+[11/13 18:49] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgM8_s30/final.pth runs/v2_sgM8_s30/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgM8_s30_b_heldout.txt 2>&1
+[11/13 19:04] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/train runs/v2_sgM8_s30/final.pth runs/v2_sgM8_s30/final_b_heldout.npz data/split/val_v1.json > runs/v2_sgM8_s30_b_heldout.txt 2>&1
+[11/13 19:04] 開始: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgM8_s30/final.pth runs/v2_sgM8_s30/final_b_tests1111.npz > runs/v2_sgM8_s30_b_tests1111.txt 2>&1
+[11/13 19:05] 結束 exit=0: "$PY" -I -X utf8 src/embed_buckets.py data/cache/tests_1111 runs/v2_sgM8_s30/final.pth runs/v2_sgM8_s30/final_b_tests1111.npz > runs/v2_sgM8_s30_b_tests1111.txt 2>&1
+[11/13 19:05] 開始: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgM8_s30 runs/win/v2_sgM8_s30.npz > runs/v2_sgM8_s30_win.txt 2>&1
+[11/13 19:07] 結束 exit=0: "$PY" -I -X utf8 experiments/embed_windows.py v2_sgM8_s30 runs/win/v2_sgM8_s30.npz > runs/v2_sgM8_s30_win.txt 2>&1
+[11/13 19:07] 開始: until ! ps -ef | grep -v grep | grep -q "eval_v12.sh"; do sleep 60; done  # 等所有第十二版評估跑完才算佇列清空（讓防睡眠程式撐到評估結束）；之後新增的顯示卡工作要插在這一行之前
+[11/13 19:16] 結束 exit=0: until ! ps -ef | grep -v grep | grep -q "eval_v12.sh"; do sleep 60; done  # 等所有第十二版評估跑完才算佇列清空（讓防睡眠程式撐到評估結束）；之後新增的顯示卡工作要插在這一行之前
+[11/13 19:16] 佇列清空

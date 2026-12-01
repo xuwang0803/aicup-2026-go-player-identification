@@ -1,0 +1,37 @@
+# 照 README 把官方資料、資料包與第三方檔案放進專案根目錄後，這些都不能推上公開的程式碼庫。
+# 棋譜與官方測試資料受保密約定；資料包只在主辦單位需要驗證時提供。
+
+# 官方資料與快取
+data/
+
+# 上傳檔與歷史版本
+submissions/
+
+# runs/ 底下只公開程式（.py、.sh），其餘都是分數檔、權重與 log
+runs/**
+!runs/**/
+!runs/**/*.py
+!runs/**/*.sh
+
+# 模型權重、向量與分數檔
+*.npz
+*.npy
+*.pth
+*.pt
+*.ckpt
+*.bin.gz
+hyb/hybrid_style_*/
+scratch/
+
+# 第三方軟體（請依 README 第八節自行下載）
+external/
+tools/katago/opencl/
+tools/katago/models/
+tools/katago/logs/
+
+# 執行時產生的檔
+repro_out/
+tools/queue/gpu_queue.txt
+__pycache__/
+*.pyc
+.venv/

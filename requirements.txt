@@ -1,0 +1,10 @@
+# 開發與重現時的環境：Windows 11、Python 3.12.10、Git Bash。版本取自當時虛擬環境的 pip freeze。
+# torch 是 CUDA 12.8 的版本（RTX 5070 Ti 需要 cu128），要從 PyTorch 的套件庫安裝：
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+# 「層級一重現」（repro/level1.sh）只用 CPU、不需要顯示卡；我們驗證時用的也是上面這個 cu128 版本。
+# 換成其他版本的 torch 時，重學重排模型那一步的數值可能在末位有差異，最終檔仍以存好的重排模型產生。
+numpy==2.5.4
+pandas==3.1.1
+scipy==1.18.1
+sgfmill==1.1.1
+torch==2.11.0

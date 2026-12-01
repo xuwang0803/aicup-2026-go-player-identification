@@ -1,0 +1,68 @@
+experiments/round10_dir/S/s_o1_delta.py
+  原：members.append((p if p[:2].upper() == 'C:' else C.R + p, nm))
+  改：members.append((p if (p[:2].upper() == 'C:' or p.startswith(C.R)) else C.R + p, nm))
+  原因：原檔用「是不是 C: 開頭」分辨 LM 成員清單裡的絕對路徑，其餘視為相對 runs/；交件版的腳本寫進清單的是 runs/ 開頭的相對路徑，所以多認一種「runs/ 開頭就照原樣使用」
+experiments/round11/K/k_real_comp.py
+  原：COMP = {'HYB': 'hybrid_style_24102_expanded_t8', 'PRF': 'profile_shift_24502', 'DAN': 'hybrid_style_dan_25602'}
+  改：COMP = {'HYB': 'hybrid_style_24102_expanded_t8'}
+  原因：原檔依序重算三個成分；PRF、DAN 兩個最後沒有採用，它們的向量檔不在交件範圍，原樣執行會在寫完 C_HYB.npz 之後停下。交件版只留最終檔用到的 HYB
+experiments/round5/synth_eval_lmset.py
+  原：out.append((p if p[:2].upper() == 'C:' else C.R + p, nm))
+  改：out.append((p if (p[:2].upper() == 'C:' or p.startswith(C.R)) else C.R + p, nm))
+  原因：原檔用「是不是 C: 開頭」分辨 LM 成員清單裡的絕對路徑，其餘視為相對 runs/；交件版的腳本寫進清單的是 runs/ 開頭的相對路徑，所以多認一種「runs/ 開頭就照原樣使用」
+experiments/round6/cline28_ltr_cv.py
+  原：FEATP = a.feat if os.path.isabs(a.feat) else OUT + a.feat
+  改：FEATP = a.feat if (os.path.isabs(a.feat) or os.path.exists(a.feat)) else OUT + a.feat
+  原因：原檔用「是不是絕對路徑」判斷特徵檔的位置；交件版的指令改用相對路徑，所以多認一種「這個相對路徑的檔案存在」
+experiments/round6/cline28_ltr_data.py
+  原：路徑不是 C: 開頭時視為相對 runs/）
+  改：路徑是 C: 開頭或 runs/ 開頭時照原樣使用，其餘視為相對 runs/）
+  原因：檔頭說明配合下一條修正改寫
+experiments/round6/cline28_ltr_data.py
+  原：out.append((p if p[:2].upper() == 'C:' else C.R + p, nm))
+  改：out.append((p if (p[:2].upper() == 'C:' or p.startswith(C.R)) else C.R + p, nm))
+  原因：原檔用「是不是 C: 開頭」分辨 LM 成員清單裡的絕對路徑，其餘視為相對 runs/；交件版的腳本寫進清單的是 runs/ 開頭的相對路徑，所以多認一種「runs/ 開頭就照原樣使用」
+experiments/round9/meta_fp_cline28.py
+  原：members.append((p if p[:2].upper() == 'C:' else C.R + p, nm))
+  改：members.append((p if (p[:2].upper() == 'C:' or p.startswith(C.R)) else C.R + p, nm))
+  原因：原檔用「是不是 C: 開頭」分辨 LM 成員清單裡的絕對路徑，其餘視為相對 runs/；交件版的腳本寫進清單的是 runs/ 開頭的相對路徑，所以多認一種「runs/ 開頭就照原樣使用」
+experiments/selftest_v17v18/stage_resid.sh
+  原：S=scratch
+
+  改：S=experiments/selftest_v17v18
+
+  原因：比較程式 v16_add.py 改指專案內的相同副本
+experiments/selftest_v17v18/stage_round4.sh
+  原：S=scratch
+
+  改：S=experiments/selftest_v17v18
+
+  原因：比較程式 v17_add.py 改指專案內的相同副本
+runs/levers_night_1117/local/run_nt8_all.sh
+  原：cd "$(dirname "$0")"
+
+  改：cd .
+
+  原因：原腳本先切到自己的資料夾再呼叫 nb3.py；交件版的 nb3.py、nb2.py 讀的是相對於專案根目錄的路徑，所以腳本改成在專案根目錄執行，程式與輸出檔寫成完整的相對路徑
+runs/levers_night_1117/local/run_nt8_all.sh
+  原：-I -X utf8 nb3.py --pool
+  改：-I -X utf8 runs/levers_night_1117/local/nb3.py --pool
+  原因：原腳本先切到自己的資料夾再呼叫 nb3.py；交件版的 nb3.py、nb2.py 讀的是相對於專案根目錄的路徑，所以腳本改成在專案根目錄執行，程式與輸出檔寫成完整的相對路徑
+runs/levers_night_1117/local/run_nt8_all.sh
+  原：--out nb/NT8_$P.npz
+  改：--out runs/levers_night_1117/local/nb/NT8_$P.npz
+  原因：原腳本先切到自己的資料夾再呼叫 nb3.py；交件版的 nb3.py、nb2.py 讀的是相對於專案根目錄的路徑，所以腳本改成在專案根目錄執行，程式與輸出檔寫成完整的相對路徑
+src/network.py
+  原："""官方 baseline 模型架構（取自 AILAB-NDHU/AICup-2026-Tutorial 的 network.py，未修改）。"""
+  改："""官方 baseline 模型架構的節錄（取自 AILAB-NDHU/AICup-2026-Tutorial 的 network.py）：保留 ResidualBlock 與 GoPlayerResNet，刪去沒有用到的 GoRankResNet。ResidualBlock 的程式沒有更動；GoPlayerResNet 只改寫說明文字與排版，計算相同。"""
+  原因：原檔頭寫「未修改」，和實際不符：這個檔是官方 network.py 的節錄，刪了一個類別、改寫了說明文字。只改檔頭這一行說明
+hyb/run_competition_trial.py
+  原：lm_members.append((RUNS / path, name))
+  改：lm_members.append(((PROJECT / path) if path.startswith("runs/") else (RUNS / path), name))
+  原因：原檔把 LM 成員清單裡的路徑一律接在 runs/ 後面（原清單寫的是完整路徑，接上去不受影響）；交件版的腳本寫進清單的是 runs/ 開頭的相對路徑，所以多認一種「runs/ 開頭就照原樣使用」
+tools/queue/stage_adapter.sh
+  原：S=scratch
+
+  改：S=experiments/selftest_v17v18
+
+  原因：比較程式 v16_add.py 改指專案內的相同副本
